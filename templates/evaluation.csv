@@ -1,0 +1,4 @@
+﻿case_id,fictional_question,test_role,corpus_version,relevant_source_ids,expected_facts,retrieved_source_ids,observed_answer,citation_check,abstention_expected,permission_check,reviewer,failure_notes
+
+TEST-001,,,,,,,,,,,,
+
